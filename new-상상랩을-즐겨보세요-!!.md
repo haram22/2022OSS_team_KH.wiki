@@ -22,7 +22,7 @@ Delete: 예약 목록에서 삭제.<br>
 ⭐️ 개발 일정 <br>
 5월 1일: Repositort 생성 및 주제 선정하기<br>
 5월 2일: 주제 선정 후 구체적인 의논, README.md파일 작성, 프로젝트 설계, 역할 분담<br>
-5월 3~9일: 1차 함수 구현(Reservation, PrintList, Findroom, Menu, Input, Update, Delete_r, SaveData, LoadData) 및 실행, 구현과 실행 중에 발생하는 오류 해결, 수정.<br>
+5월 3 ~ 9일: 1차 함수 구현(Reservation, PrintList, Findroom, Menu, Input, Update, Delete_r, SaveData, LoadData) 및 실행, 구현과 실행 중에 발생하는 오류 해결, 수정.<br>
 5월 10~15일: 2차 함수 구현(Findtime) 및 실행, conflict 발생 후 수정, 오류 해결, 최종 검토 <br>
 
 
